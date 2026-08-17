@@ -55,7 +55,7 @@ hiện tại đã đủ tốt, họ không thấy cần thay đổi.
 
 ## 3. Conversation Guide bản cuối (Chặng 2, sau khi sửa)
 
-**Tuyển người:** đã ghi chú/highlight/lưu nội dung học tập để xem sau, trong 7 ngày gần đây.
+**Người tham gia:** đã ghi chú/highlight/lưu nội dung học tập để xem sau, trong 7 ngày gần đây.
 **Recruitment check:** "Trong khoảng một tuần vừa rồi, bạn có ghi chú lại kiến thức nào khi học không?"
 
 **Mở đầu:**
@@ -100,6 +100,6 @@ hiện tại đã đủ tốt, họ không thấy cần thay đổi.
 chưa được đồng ý · dùng lời khen làm evidence.
 
 ## 4. Khai báo sử dụng AI
-Công cụ AI đã dùng: ........................................
+Công cụ AI đã dùng: Claude AI
 Mục đích sử dụng: gợi ý cách diễn đạt / rà soát câu hỏi dẫn dắt (không dùng để tạo interview data, bịa
 quote, hoặc viết reflection thay).
